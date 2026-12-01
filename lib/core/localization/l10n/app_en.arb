@@ -1,0 +1,62 @@
+{
+  "@@locale": "en",
+  "kSomethingWentWrong": "Something went wrong. Please try again.",
+  "kYouAreOffline": "You are offline",
+  "kYouAreOnline": "You are back online",
+  "kSessionExpired": "Your session has expired. Please sign in again.",
+  "kCancel": "Cancel",
+  "kOpenSettings": "Open Settings",
+  "kPermissionRequired": "Permission Required",
+  "kPermissionRequiredDescription": "This permission is required to use this feature. Please enable it in settings.",
+  "kErrorTimeout": "The connection timed out. Please check your internet connection.",
+  "kErrorNoInternet": "No internet connection.",
+  "kErrorBadCertificate": "The connection is not secure.",
+  "kErrorDataFormat": "Received data in an unexpected format.",
+  "kErrorServer": "The server is not responding ({statusCode}). Please try again in a moment.",
+  "@kErrorServer": {
+    "placeholders": {
+      "statusCode": {
+        "type": "int"
+      }
+    }
+  },
+  "kErrorBadResponse": "Received an invalid response from the server ({statusCode}).",
+  "@kErrorBadResponse": {
+    "placeholders": {
+      "statusCode": {
+        "type": "int"
+      }
+    }
+  },
+  "kFieldRequired": "This field is required",
+  "kEmailRequired": "Email is required",
+  "kInvalidEmail": "Please enter a valid email address",
+  "kPasswordRequired": "Password is required",
+  "kInvalidPassword": "Password must be at least 8 characters, include an uppercase letter, a number, and a special character",
+  "kConfirmPasswordRequired": "Please confirm your password",
+  "kPasswordDoNotMatch": "Passwords do not match",
+  "kNewPasswordRequired": "New password is required",
+  "kInvalidNewPassword": "New password must be at least 8 characters, include an uppercase letter, a number, and a special character",
+  "kOldNewCannotBeSame": "New password cannot be the same as the old password",
+  "kNameRequired": "Name is required",
+  "kInvalidName": "Please enter a valid name",
+  "kFirstNameRequired": "First name is required",
+  "kInvalidFirstName": "Please enter a valid first name",
+  "kLastNameRequired": "Last name is required",
+  "kInvalidLastName": "Please enter a valid last name",
+  "kUsernameEmpty": "Username cannot be empty",
+  "kUsernameLengthError": "Username must be between 3 and 16 characters",
+  "kUsernameInvalidChars": "Username can contain only letters, numbers, _ and -",
+  "kMobileNumberRequired": "Phone number is required",
+  "kInvalidMobileNumber": "Phone number must contain only digits and be 7 to 15 digits long",
+  "kOtpRequired": "OTP is required",
+  "kOtpWrongLength": "OTP must be {length} digits long",
+  "@kOtpWrongLength": {
+    "placeholders": {
+      "length": {
+        "type": "int"
+      }
+    }
+  },
+  "kOtpDigitsOnly": "OTP must contain digits only"
+}
